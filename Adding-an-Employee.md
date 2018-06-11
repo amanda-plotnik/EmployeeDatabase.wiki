@@ -1,3 +1,5 @@
+*This section of the wiki will detail the process of adding employees to your EMS. To go home, click [here](https://github.com/amanda-plotnik/EmployeeDatabase/wiki).*
+
 The first step to using your EMS is by adding an employee to be kept track of. Start by Clicking the “**ADD**” button on the left menu bar. This is the resulting screen:
 
 ![](https://github.com/amanda-plotnik/EmployeeDatabase/blob/master/Wiki%20Assets/add%20emp.png)
