@@ -17,5 +17,3 @@ For a full time employee, a similar process applies. After clicking “**ADD**�
 Regardless of which type of employee you select, after clicking “Add Employee”, the following confirmation dialogue should appear:
 
 ![](https://github.com/amanda-plotnik/EmployeeDatabase/blob/master/Wiki%20Assets/emp%20added.png)
-
-For other functions of the EMS, visit the wiki sidebar for more!
